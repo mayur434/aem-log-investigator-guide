@@ -2,17 +2,11 @@
 title: For architects
 ---
 
+import { Architecture } from '@site/src/components/Visuals'
+
 ## How it fits together
 
-```text
-Browser (Experience Cloud shell, React Spectrum)
-   │  signed-in requests only
-   ▼
-App Builder web actions ── start ──► background workers
-   │                                   │  read one log each from the Cloud Manager API
-   │                                   ▼
-   └──────────── I/O State (settings, progress)   I/O Files (compressed lines, results)
-```
+<Architecture />
 
 ## Design choices
 

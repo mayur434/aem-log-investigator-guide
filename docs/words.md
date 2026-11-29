@@ -2,13 +2,13 @@
 title: Words you will see
 ---
 
+import { VisitPath } from '@site/src/components/Visuals'
+
 A **log** is a diary that a system writes. Each line says what happened and when.
 
 A visit to a website passes through these steps:
 
-```text
-Visitor  →  CDN  →  Dispatcher  →  AEM
-```
+<VisitPath />
 
 | Word | Plain meaning |
 |---|---|

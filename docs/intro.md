@@ -1,9 +1,9 @@
 ---
-slug: /
+slug: /overview
 title: What this app does
 ---
 
-**When a website is slow or failing, the answer is usually in the logs. This app helps you find it without downloading huge files or knowing how to read them.**
+<p className="lede">When a website is slow or failing, the answer is usually in the logs. This app helps you find it without downloading huge files or knowing how to read them.</p>
 
 It works with Adobe Experience Manager as a Cloud Service (AEMaaCS) and opens inside Adobe Experience Cloud.
 
