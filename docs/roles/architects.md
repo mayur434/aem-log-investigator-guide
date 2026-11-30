@@ -8,6 +8,8 @@ import { Architecture } from '@site/src/components/Visuals'
 
 <Architecture />
 
+See [How it is built](../how-it-is-built.md) for the full diagram, the step by step flow and the tech stack.
+
 ## Design choices
 
 | Choice | Reason |

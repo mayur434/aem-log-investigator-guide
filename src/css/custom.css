@@ -75,3 +75,30 @@ a:focus-visible, button:focus-visible { outline: 3px solid #6366f1; outline-offs
 .arch__box small { display: block; color: var(--text-muted); font-size: .84rem; line-height: 1.4; }
 .arch__link { text-align: center; padding: .55rem 0; font-size: .76rem; font-weight: 650; text-transform: uppercase; letter-spacing: .08em; color: var(--text-muted); }
 .arch__link span::before { content: '↓  '; color: var(--ifm-color-primary); }
+
+/* system diagram and functional flow */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.sys { margin: 1.5rem 0 2rem; }
+.sys__grid { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 2.2fr) auto minmax(0, 1fr); gap: .45rem; align-items: stretch; }
+.sys__zone { border-radius: 16px; border: 1px solid var(--surface-border); background: var(--tint-bg); padding: .75rem; display: flex; flex-direction: column; }
+.sys__zone--app { border: 2px solid var(--ifm-color-primary); }
+.sys__title { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; text-align: center; color: var(--text-muted); margin: 0 0 .75rem !important; }
+.sys__zone ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; justify-content: center; gap: .6rem; flex: 1; }
+.sys__box { display: flex; flex-direction: column; align-items: center; text-align: center; gap: .45rem; margin: 0 !important; padding: .85rem .6rem; background: var(--surface); border: 1px solid var(--surface-border); border-radius: 12px; box-shadow: var(--shadow-sm); }
+.sys__text strong { display: block; font-size: .9rem; line-height: 1.35; }
+.sys__text small { display: block; color: var(--text-muted); font-size: .78rem; line-height: 1.4; }
+.sys__steps { display: flex; gap: .3rem; }
+.sys__num { display: inline-grid; place-items: center; flex: 0 0 auto; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--brand-gradient); color: #fff; font-size: .75rem; font-weight: 700; }
+.sys__link { align-self: center; color: var(--ifm-color-primary); font-size: 1.3rem; }
+.sys figcaption { text-align: center; font-size: .82rem; color: var(--text-muted); margin-top: .75rem; }
+.sys__zone--app ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.sys__zone { padding: .6rem; }
+.sys__box { padding: .65rem .45rem; gap: .35rem; }
+.sys__box .iconBadge { width: 2.25rem; height: 2.25rem; }
+@media (max-width: 500px) { .sys__zone--app ul { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 1150px) { .sys__grid { grid-template-columns: minmax(0, 1fr); } .sys__link { justify-self: center; transform: rotate(90deg); } }
+.steps { list-style: none; padding: 0 !important; margin: 1.5rem 0 2rem; }
+.steps li { position: relative; display: flex; gap: 1rem; margin: 0 !important; padding-bottom: 1.1rem; }
+.steps li:not(:last-child)::before { content: ''; position: absolute; left: .72rem; top: 1.6rem; bottom: .1rem; width: 2px; background: var(--surface-border); }
+.steps li p { margin: .2rem 0 0; color: var(--text-muted); font-size: .95rem; }
+.steps__who { display: inline-block; font-size: .72rem; font-weight: 650; padding: .05rem .55rem; border-radius: 999px; background: var(--badge-bg); color: var(--ifm-color-primary); margin-left: .4rem; }

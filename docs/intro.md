@@ -36,7 +36,7 @@ The records that answer this are called **logs**. There are several of them, eac
 | Account manager or client | [For accounts and clients](roles/accounts-clients.md) | [Examples](examples.md) |
 | Management | [For management](roles/management.md) | [Questions](faq.md) |
 | Developer or support engineer | [Investigate a problem](use-the-app/investigate.md) | [For developers](roles/developers.md) |
-| Architect | [For architects](roles/architects.md) | [Reading the results](use-the-app/results.md) |
+| Architect | [For architects](roles/architects.md) | [How it is built](how-it-is-built.md) |
 
 ## Three things to know
 

@@ -22,6 +22,7 @@ module.exports = {
         { to: '/overview', label: 'Overview', position: 'left' },
         { to: '/use-the-app/investigate', label: 'How to use', position: 'left' },
         { to: '/examples', label: 'Examples', position: 'left' },
+        { to: '/how-it-is-built', label: 'How it is built', position: 'left' },
         { to: '/faq', label: 'Questions', position: 'left' }
       ]
     },
@@ -29,7 +30,7 @@ module.exports = {
       style: 'light',
       links: [
         { title: 'Use the app', items: [{ label: 'Investigate a problem', to: '/use-the-app/investigate' }, { label: 'Reading the results', to: '/use-the-app/results' }, { label: 'Log files', to: '/use-the-app/log-files' }] },
-        { title: 'Learn', items: [{ label: 'What this app does', to: '/overview' }, { label: 'Words you will see', to: '/words' }, { label: 'Examples', to: '/examples' }] },
+        { title: 'Learn', items: [{ label: 'What this app does', to: '/overview' }, { label: 'Words you will see', to: '/words' }, { label: 'Examples', to: '/examples' }, { label: 'How it is built', to: '/how-it-is-built' }] },
         { title: 'For your role', items: [{ label: 'Accounts and clients', to: '/roles/accounts-clients' }, { label: 'Management', to: '/roles/management' }, { label: 'Architects', to: '/roles/architects' }, { label: 'Developers', to: '/roles/developers' }] }
       ],
       copyright: 'Screenshots use demo data.'
