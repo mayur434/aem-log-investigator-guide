@@ -36,5 +36,8 @@ Deploy creates a daily check that runs the cleanup when due.
 |---|---|
 | `npm test` | Parsing, filters, reading, linking, actions, security settings |
 | `npm run test:e2e` | The screens in a browser, with an automatic accessibility scan |
+| `npm run test:matrix` | Every combination of logs a person can choose (all 31 subsets of the test logs, plus empty windows and conditions that keep nothing or something). It opens each one in a browser and checks every tab: the right tabs, no errors, nothing blank or stuck loading, no summary that contradicts the numbers, and an accessibility scan. It also opens every log in the Log files section |
+
+`npm test` also runs a matrix: every combination of logs through every analysis section, and every filter field with every way of comparing it, for every log type, so the screens and the server always agree.
 
 Automatic scans find only part of accessibility problems. Test with a keyboard and a screen reader too.

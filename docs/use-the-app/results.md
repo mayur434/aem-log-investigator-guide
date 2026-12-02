@@ -17,8 +17,18 @@ You only see the views that fit the logs you chose.
 
 Start here. **What we found** lists the most important points first. Buttons such as **See them** open the matching list. Below are key numbers and charts for traffic, response time and errors.
 
-- **Problem** needs attention. **Check** is worth a look.
+- **Problem** needs attention. **Check** is worth a look. **Good** means nothing wrong was found for that point.
 - **Slowest 5%** means 1 visit in 20 took that long or longer.
+
+What the summary says depends on the logs you chose:
+
+| If you chose | The summary tells you |
+|---|---|
+| CDN, AEM request or Dispatcher logs | Failed or slow requests, and which requests are missing from a later log |
+| An AEM error log | How many **ERROR** lines there are, per minute, what the busiest source is, and how many **WARN** lines. A few errors are normal on a busy site. What matters is whether the number is much higher than usual, or new. A rate above the limit your administrator set is called **very high** |
+| A log that kept no lines | Which logs kept nothing, and why that can happen (not published yet by Cloud Manager, your conditions removed every line, or nothing was logged) |
+
+If nothing was found anywhere, it says so in words: no failed or slow requests, no missing requests and no errors.
 
 ## Request journeys
 
