@@ -54,7 +54,7 @@ const FLOW = [
   ['Describe the problem', 'App screens', 'Choose the environment, time window, logs and conditions. The screen checks every value.'],
   ['Start', 'Web action', 'Checks your sign-in and the same rules again, saves the investigation and starts one worker per log.'],
   ['Find the logs', 'Read worker', 'Gets a server token from Adobe IMS and asks the Cloud Manager API where each log is.'],
-  ['Read only what is needed', 'Read worker', 'Today: jumps to your time window in the live file. Earlier days: streams the compressed file and stops after the window.'],
+  ['Read only what is needed', 'Read worker', 'Today: checks the newest published line, then jumps to your time window in the live file. Earlier days: streams the compressed file and stops after the window.'],
   ['Save', 'Read worker', 'Stores matching lines compressed in I/O Files and records progress in I/O State.'],
   ['Connect', 'Linking worker', 'When all logs are read, links CDN, dispatcher, AEM request and error lines, and builds the findings.'],
   ['Show', 'App screens', 'Shows progress, then results page by page. Downloads use short-lived links.']

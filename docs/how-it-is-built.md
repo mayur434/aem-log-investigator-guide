@@ -20,6 +20,7 @@ If a worker stops unexpectedly, the screen marks that log **Could not read** ins
 
 | Flow | What happens |
 |---|---|
+| Is today's log ready? | When you choose logs for today, a web action reads a few kilobytes from the end of each live file to find its newest line and compares it with the clock. The screen then says how far behind each log is, offers to move the window, and changes the Run buttons if a log has not caught up |
 | Download a past day | A web action asks the Cloud Manager API for a short-lived link, and your browser downloads the compressed file |
 | Live view | While the page is open, a web action reads only the newest lines of today's file and applies your filters |
 | Stored data | A web action lists saved files, creates short-lived download links, keeps data longer or deletes it |

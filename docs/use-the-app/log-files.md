@@ -26,3 +26,5 @@ Pick the environment, then press **Choose** next to a log.
 - **Filter these lines** works like [conditions](conditions.md).
 
 If nothing matches, you see **No lines yet**.
+
+If Cloud Manager is more than 10 minutes behind on this log, an orange note says how far, and shows the time of the newest line. The lines shown are the newest that exist. See [the FAQ](../faq.md#why-are-there-no-lines-for-a-very-recent-window).
