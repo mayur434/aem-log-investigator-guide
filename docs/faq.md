@@ -30,6 +30,9 @@ Press **Read again**. If it fails again, try a shorter window, and send the mess
 ### Why are many visits "Not found"?
 See [Request journeys](use-the-app/results.md#request-journeys). It can be real, or the page address can differ between logs.
 
+### Why can I only choose up to 30 minutes?
+Logs are very large (a busy day can be tens of gigabytes), so the app is for live debugging and for a chunk of logs from one specific stretch. Pick a 30 minute window around the problem. If you need to look at a longer period, run another investigation for the next stretch. An administrator can change the limit; see [Limits and settings](roles/architects.md#limits-and-settings-you-can-change).
+
 ### Why can't I pick an older date?
 Adobe provides logs for today and the 7 days before.
 

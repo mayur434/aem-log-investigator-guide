@@ -34,15 +34,26 @@ CDN → dispatcher → AEM request → AEM error lines, using the page address, 
 - There are no app roles: everyone who can open the app has the same access. Private investigations are visible only to their owner.
 - Download links are short-lived.
 
-## Limits
+## Limits and settings you can change
 
-| Limit | Value |
-|---|---|
-| Time window | 6 hours |
-| Log age | Today and the 7 days before |
-| Logs per investigation | 12 |
-| Lines kept per log | 1.5 million |
-| Lines connected per investigation | 3 million |
-| Conditions per log | 20 |
+Every guardrail and threshold lives in the app's `.env` file, not in the code. Change a value, then run `aio app deploy`. A missing or empty value uses the default. A value outside its safe range is pulled back into it.
 
-These are the app's limits. Very busy windows or large past-day logs can reach memory or time limits before them.
+| Limit | Default | `.env` name |
+|---|---|---|
+| Longest time window (minutes). Logs are very large, so this is for live debugging and one specific stretch | 30 (allowed 1 to 360) | `GUARD_MAX_WINDOW_MINUTES` |
+| Days back a window may start (Cloud Manager keeps today plus 7) | 7 (allowed 0 to 7) | `GUARD_MAX_DAYS_BACK` |
+| Logs per investigation | 12 | `GUARD_MAX_LOGS` |
+| Conditions per log | 20 | `GUARD_MAX_CONDITIONS` |
+| Own address rules | 20 | `GUARD_MAX_RULES` |
+| Live view warns when a log is this many minutes behind | 10 | `GUARD_LIVE_LAG_WARN_MINUTES` |
+| Seconds a window may pass the newest published line before the app says the log is behind | 60 | `GUARD_LAG_TOLERANCE_SECONDS` |
+| Default days saved data is kept (people can change it in Settings) | 10 | `DEFAULT_RETENTION_DAYS` |
+| Default days between cleanups | 15 | `DEFAULT_CLEANUP_EVERY_DAYS` |
+| Lines kept per log | 1,500,000 | `MAX_RECORDS_PER_LOG` |
+| Lines connected per investigation | 3,000,000 | `CORRELATE_MAX_RECORDS` |
+| Data read per log (MB) | 4096 | `MAX_MB_PER_LOG` |
+| How long one read run may last (ms) | 3,000,000 | `RUN_BUDGET_MS` |
+
+The project ships a `.env.example` that lists every value with a short explanation. The screens read the same values from the server, so the time choices, the messages and the checks always agree with the limit you set. An investigation saved under a longer limit is refused at **Run** if the limit is later lowered, with a message that asks you to shorten it.
+
+Very busy windows or large past-day logs can reach memory or time limits before them.

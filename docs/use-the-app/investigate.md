@@ -10,14 +10,14 @@ An investigation reads one time window from the logs you choose, then connects t
 
 1. Choose the **environment**.
 2. Choose the time in one of two ways:
-   - Press a **quick time** (Last 30 minutes, Last hour, Last 3 hours, Last 6 hours), or
+   - Press a **quick time** (Last 5 minutes, Last 15 minutes, Last 30 minutes), or
    - Choose the **Day**, the **Start time** and **For how long**. There is no calendar to fiddle with. The three choices only offer what is allowed.
 
 A line under the choices always repeats the window in your time zone and in UTC, for example `15:30 to 15:40 IST. In UTC: 10:00 to 10:10`. The window starts as the last 30 minutes, so it is never empty.
 
 Rules:
 
-- The window can be up to **6 hours** (the length choices stop there).
+- The window can be up to **30 minutes** (the length choices stop there). Logs are very large, so the app is made for live debugging and for a chunk of logs from one specific stretch. An administrator can change this limit (see [Limits and settings](../roles/architects.md#limits-and-settings-you-can-change)).
 - It must be within the last **7 days** (the day choice lists exactly those days).
 - Times are in your app's time zone. The app converts to UTC for you.
 

@@ -77,4 +77,4 @@ If a worker stops unexpectedly, the screen marks that log **Could not read** ins
 - **Compressing.** Saved lines take a fraction of the space.
 - **Paging.** Screens load one page of results at a time.
 
-Limits are listed under [For architects](roles/architects.md#limits).
+Limits, and the `.env` values that change them, are listed under [For architects](roles/architects.md#limits-and-settings-you-can-change).
